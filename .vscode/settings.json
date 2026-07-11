@@ -1,0 +1,9 @@
+{
+  "code-runner.executorMap": {
+    "javascript": "node",
+    "typescript": "npx tsx"
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "files.defaultLanguage": "javascript"
+}
